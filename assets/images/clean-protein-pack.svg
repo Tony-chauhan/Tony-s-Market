@@ -1,0 +1,16 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="#E6F1F7"/>
+  <rect x="58" y="66" width="524" height="348" rx="32" fill="url(#bg)"/>
+  <rect x="142" y="164" width="116" height="152" rx="30" fill="#F3F8FC"/>
+  <circle cx="390" cy="205" r="30" fill="#FFF7EC"/>
+  <circle cx="450" cy="215" r="30" fill="#FFF7EC"/>
+  <rect x="322" y="252" width="156" height="58" rx="22" fill="#315772"/>
+  <text x="70" y="378" fill="#FFF9F2" font-size="26" font-family="Arial, sans-serif" letter-spacing="4">TONY'S MARKET</text>
+  <text x="70" y="410" fill="#FFF9F2" font-size="48" font-family="Georgia, serif">Clean Protein Pack</text>
+  <defs>
+    <linearGradient id="bg" x1="94" y1="98" x2="554" y2="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3C6C8D"/>
+      <stop offset="1" stop-color="#8BB7CE"/>
+    </linearGradient>
+  </defs>
+</svg>

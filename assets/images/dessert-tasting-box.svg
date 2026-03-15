@@ -1,0 +1,19 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="#F6E8EC"/>
+  <rect x="58" y="66" width="524" height="348" rx="32" fill="url(#bg)"/>
+  <rect x="170" y="172" width="302" height="144" rx="30" fill="#F6D6DF"/>
+  <circle cx="244" cy="244" r="36" fill="#FFF7FA"/>
+  <circle cx="320" cy="244" r="36" fill="#FFE9F0"/>
+  <circle cx="396" cy="244" r="36" fill="#FFF7FA"/>
+  <path d="M216 200C223 183 241 172 259 173C247 188 236 199 216 200Z" fill="#B65E79"/>
+  <path d="M292 200C299 183 317 172 335 173C323 188 312 199 292 200Z" fill="#B65E79"/>
+  <path d="M368 200C375 183 393 172 411 173C399 188 388 199 368 200Z" fill="#B65E79"/>
+  <text x="70" y="378" fill="#FFF9F2" font-size="26" font-family="Arial, sans-serif" letter-spacing="4">TONY'S MARKET</text>
+  <text x="70" y="410" fill="#FFF9F2" font-size="48" font-family="Georgia, serif">Dessert Tasting Box</text>
+  <defs>
+    <linearGradient id="bg" x1="93" y1="98" x2="555" y2="385" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8F4B60"/>
+      <stop offset="1" stop-color="#E6A7B7"/>
+    </linearGradient>
+  </defs>
+</svg>

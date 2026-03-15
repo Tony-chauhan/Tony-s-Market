@@ -1,0 +1,18 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="#F5E8D7"/>
+  <rect x="58" y="66" width="524" height="348" rx="32" fill="url(#bg)"/>
+  <ellipse cx="216" cy="240" rx="90" ry="92" fill="#FFB54A"/>
+  <ellipse cx="328" cy="220" rx="78" ry="80" fill="#FF8C42"/>
+  <ellipse cx="418" cy="262" rx="82" ry="84" fill="#FFCF6D"/>
+  <path d="M205 138C211 123 226 114 241 114C230 132 223 145 205 150V138Z" fill="#2F6E46"/>
+  <path d="M322 128C330 113 346 103 362 104C349 122 342 135 322 140V128Z" fill="#3A7A4F"/>
+  <path d="M414 170C420 157 435 149 449 150C439 166 431 177 414 181V170Z" fill="#2B6543"/>
+  <text x="70" y="378" fill="#FFF9F2" font-size="26" font-family="Arial, sans-serif" letter-spacing="4">TONY'S MARKET</text>
+  <text x="70" y="410" fill="#FFF9F2" font-size="48" font-family="Georgia, serif">Citrus Harvest Box</text>
+  <defs>
+    <linearGradient id="bg" x1="85" y1="93" x2="547" y2="387" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F3429"/>
+      <stop offset="1" stop-color="#D56D3D"/>
+    </linearGradient>
+  </defs>
+</svg>

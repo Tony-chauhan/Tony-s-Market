@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Secure checkout for Tony's Market orders.">
+  <title>Tony's Market | Checkout</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+  <div class="checkout-shell">
+    <header class="checkout-topbar">
+      <a class="back-link" href="index.html">← Back to market</a>
+      <p>Secure checkout • encrypted payment • live dispatch updates</p>
+    </header>
+
+    <main class="checkout-layout">
+      <section class="checkout-form-panel">
+        <div class="panel-heading">
+          <p class="eyebrow">Final step</p>
+          <h1>Complete your order</h1>
+          <p>Confirm your details, choose payment, and place your Tony's Market order.</p>
+        </div>
+
+        <form id="checkout-form" novalidate>
+          <div class="form-card">
+            <h2>Contact details</h2>
+            <div class="field-grid two-col">
+              <label>
+                Full name
+                <input type="text" name="fullName" required placeholder="Aarav Sharma">
+              </label>
+              <label>
+                Phone number
+                <input type="tel" name="phone" required placeholder="+91 98765 43210">
+              </label>
+            </div>
+            <label>
+              Email address
+              <input type="email" name="email" required placeholder="you@example.com">
+            </label>
+          </div>
+
+          <div class="form-card">
+            <h2>Delivery address</h2>
+            <label>
+              Street address
+              <input type="text" name="street" required placeholder="24 Green Avenue, Apt 5B">
+            </label>
+            <div class="field-grid two-col">
+              <label>
+                City
+                <input type="text" name="city" required placeholder="Delhi">
+              </label>
+              <label>
+                Pincode
+                <input type="text" name="pincode" required placeholder="110001" pattern="[0-9]{6}">
+              </label>
+            </div>
+            <label>
+              Delivery notes (optional)
+              <textarea name="notes" rows="3" placeholder="Gate number, landmark, or preferred drop instructions"></textarea>
+            </label>
+          </div>
+
+          <div class="form-card">
+            <h2>Payment method</h2>
+            <div class="payment-choice" role="radiogroup" aria-label="Payment method">
+              <label>
+                <input type="radio" name="payment" value="card" checked>
+                <span>Card</span>
+              </label>
+              <label>
+                <input type="radio" name="payment" value="upi">
+                <span>UPI</span>
+              </label>
+              <label>
+                <input type="radio" name="payment" value="cod">
+                <span>Cash on delivery</span>
+              </label>
+            </div>
+
+            <div id="card-fields" class="field-grid two-col">
+              <label>
+                Card number
+                <input type="text" name="cardNumber" placeholder="4242 4242 4242 4242" maxlength="19">
+              </label>
+              <label>
+                Card holder
+                <input type="text" name="cardName" placeholder="Name on card">
+              </label>
+              <label>
+                Expiry date
+                <input type="text" name="expiry" placeholder="MM/YY" maxlength="5">
+              </label>
+              <label>
+                CVV
+                <input type="password" name="cvv" placeholder="123" maxlength="4">
+              </label>
+            </div>
+          </div>
+
+          <div class="checkout-actions">
+            <p id="form-message" aria-live="polite"></p>
+            <button class="place-order" type="submit">Place order</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="checkout-summary-panel">
+        <div class="summary-card sticky">
+          <div class="summary-heading">
+            <p class="eyebrow">Order summary</p>
+            <h2>Your basket</h2>
+          </div>
+
+          <div id="checkout-items" class="checkout-items"></div>
+
+          <div class="totals">
+            <div>
+              <span>Subtotal</span>
+              <strong id="summary-subtotal">$0.00</strong>
+            </div>
+            <div>
+              <span>Delivery</span>
+              <strong id="summary-delivery">$0.00</strong>
+            </div>
+            <div class="total-row">
+              <span>Total</span>
+              <strong id="summary-total">$0.00</strong>
+            </div>
+          </div>
+        </div>
+
+        <section id="confirmation-card" class="summary-card confirmation hidden" aria-live="polite">
+          <p class="eyebrow">Order confirmed</p>
+          <h2>Thanks for shopping with Tony's Market.</h2>
+          <p id="confirmation-message"></p>
+          <a class="return-link" href="index.html">Continue shopping</a>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

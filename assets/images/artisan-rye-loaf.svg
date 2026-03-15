@@ -1,0 +1,16 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="480" rx="36" fill="#F4E7DA"/>
+  <rect x="58" y="66" width="524" height="348" rx="32" fill="url(#bg)"/>
+  <path d="M155 266C155 205 204 156 264 156H376C436 156 485 205 485 266C485 314 446 353 398 353H242C194 353 155 314 155 266Z" fill="#744729"/>
+  <path d="M196 228L229 259" stroke="#C99563" stroke-width="12" stroke-linecap="round"/>
+  <path d="M274 210L307 242" stroke="#C99563" stroke-width="12" stroke-linecap="round"/>
+  <path d="M352 210L385 242" stroke="#C99563" stroke-width="12" stroke-linecap="round"/>
+  <text x="70" y="378" fill="#FFF9F2" font-size="26" font-family="Arial, sans-serif" letter-spacing="4">TONY'S MARKET</text>
+  <text x="70" y="410" fill="#FFF9F2" font-size="48" font-family="Georgia, serif">Artisan Rye Loaf</text>
+  <defs>
+    <linearGradient id="bg" x1="92" y1="96" x2="555" y2="378" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5E3D24"/>
+      <stop offset="1" stop-color="#B97843"/>
+    </linearGradient>
+  </defs>
+</svg>

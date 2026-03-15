@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Tony's Market is a premium ecommerce storefront for curated groceries, pantry staples, and fast local delivery."
+  >
+  <title>Tony's Market | Premium Everyday Commerce</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site-shell">
+    <header class="topbar">
+      <p>Now delivering premium groceries across the city in under 2 hours</p>
+      <button class="topbar-link" type="button">Track order</button>
+    </header>
+
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="Tony's Market home">
+        <span class="brand-mark">TM</span>
+        <span class="brand-text">
+          <strong>Tony's Market</strong>
+          <small>Curated grocery club</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#catalog">Shop</a>
+        <a href="#collections">Collections</a>
+        <a href="#why-us">Why us</a>
+        <a href="#stories">Stories</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="ghost-button" type="button" id="search-focus">Search</button>
+        <button class="cart-button" type="button" id="cart-toggle" aria-expanded="false" aria-controls="cart-panel">
+          Cart
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">New-season grocery commerce</p>
+          <h1>The stylish way to shop your everyday basket.</h1>
+          <p class="hero-text">
+            Tony's Market pairs editorial product discovery with same-day delivery. Shop premium produce,
+            bakery favorites, pantry upgrades, and weekly bundles through a cleaner, faster storefront.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#catalog">Shop the edit</a>
+            <button class="secondary-button" type="button" id="scroll-featured">Browse trending picks</button>
+          </div>
+          <div class="hero-pills">
+            <span>Seasonal drops</span>
+            <span>Same-day delivery</span>
+            <span>Member pricing</span>
+          </div>
+          <dl class="hero-metrics">
+            <div>
+              <dt>2 hrs</dt>
+              <dd>Average local delivery window</dd>
+            </div>
+            <div>
+              <dt>150+</dt>
+              <dd>Premium items restocked weekly</dd>
+            </div>
+            <div>
+              <dt>4.9/5</dt>
+              <dd>Customer satisfaction score</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-panel">
+          <article class="spotlight-card glass-card">
+            <div class="spotlight-media"></div>
+            <div class="spotlight-body">
+            <p class="card-label">Trending tonight</p>
+            <h2>Citrus Harvest Box</h2>
+            <p>Fresh citrus, high-contrast color, and a premium unboxing feel built for repeat orders.</p>
+            <div class="spotlight-footer">
+              <span>$24</span>
+              <button type="button" class="mini-action" data-product-id="produce-box">Add now</button>
+            </div>
+            </div>
+          </article>
+
+          <div class="hero-grid">
+            <article class="mini-stat glass-card">
+              <p>Market pulse</p>
+              <strong>08:30 PM</strong>
+              <span>Next limited restock goes live</span>
+            </article>
+            <article class="mini-stat solid-card">
+              <p>Member edge</p>
+              <strong>18%</strong>
+              <span>Average monthly savings on curated staples</span>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="trend-band" aria-label="Trending themes">
+        <div class="trend-track">
+          <span>Fresh produce edit</span>
+          <span>Bakery drop</span>
+          <span>Chef pantry picks</span>
+          <span>Protein-forward bundles</span>
+          <span>Fast dinner staples</span>
+          <span>Fresh produce edit</span>
+          <span>Bakery drop</span>
+          <span>Chef pantry picks</span>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Service highlights">
+        <div>
+          <strong>Editorial shopping flow</strong>
+          <span>Cleaner product discovery with fewer clicks and smarter grouping.</span>
+        </div>
+        <div>
+          <strong>Cold-chain delivery</strong>
+          <span>Temperature-safe packing for frozen, dairy, and fragile fresh orders.</span>
+        </div>
+        <div>
+          <strong>Live basket control</strong>
+          <span>Approve substitutions and track your order without leaving the storefront.</span>
+        </div>
+      </section>
+
+      <section class="collections section-block" id="collections">
+        <div class="section-heading">
+          <p class="eyebrow">Signature collections</p>
+          <h2>Built around routines, not generic supermarket aisles.</h2>
+        </div>
+        <div class="collection-grid">
+          <article>
+            <span>01</span>
+            <h3>Morning Reset</h3>
+            <p>Coffee, fruit, bakery, and breakfast staples ready before your first meeting.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Chef's Pantry</h3>
+            <p>Oils, spices, sauces, and elevated dry goods for ambitious home cooking.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Family Refill</h3>
+            <p>Bulk-friendly essentials with fast replenishment and predictable weekly savings.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="catalog section-block" id="catalog">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Live catalog</p>
+            <h2>Featured inventory, refreshed for a more visual shopping flow.</h2>
+          </div>
+          <p class="section-copy">
+            Use filters, search, and quick add to build a basket faster from product-led photography.
+          </p>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-group" id="filter-group" aria-label="Product categories"></div>
+          <label class="search-field" for="search-input">
+            <span class="sr-only">Search catalog</span>
+            <input id="search-input" type="search" placeholder="Search for produce, pantry, bakery...">
+          </label>
+        </div>
+
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+      </section>
+
+      <section class="why-us section-block" id="why-us">
+        <div class="section-heading">
+          <p class="eyebrow">Why Tony's Market</p>
+          <h2>Brand-led aesthetics with the pace of a serious commerce engine.</h2>
+        </div>
+
+        <div class="feature-layout">
+          <article class="feature-card accent-a">
+            <h3>Curated supply</h3>
+            <p>Every SKU is selected for repeat purchase value, freshness, and kitchen utility.</p>
+          </article>
+          <article class="feature-card accent-b">
+            <h3>Fast local logistics</h3>
+            <p>Micro-zone dispatching reduces delays and keeps fragile goods protected in transit.</p>
+          </article>
+          <article class="feature-card accent-c">
+            <h3>Smart customer control</h3>
+            <p>Order notes, substitutions, and status updates are handled in one clean flow.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stories section-block" id="stories">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Customer stories</p>
+            <h2>Trusted by households that want better groceries and a sharper digital experience.</h2>
+          </div>
+          <p class="section-copy">The redesign matters because premium grocery shopping should feel modern from first scroll to checkout.</p>
+        </div>
+
+        <div class="story-grid">
+          <article class="story-card glass-card">
+            <p class="story-quote">"The produce quality feels boutique, but the checkout is faster than any large marketplace."</p>
+            <strong>Neha Mehra</strong>
+            <span>Weekly subscriber</span>
+          </article>
+          <article class="story-card solid-card">
+            <p class="story-quote">"Tony's Market replaced three different shopping apps for our home in one week."</p>
+            <strong>Marcus Chen</strong>
+            <span>Family plan customer</span>
+          </article>
+          <article class="story-card glass-card">
+            <p class="story-quote">"The pantry bundle suggestions are actually useful, not generic upsells."</p>
+            <strong>Riya Anand</strong>
+            <span>Home cook</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter section-block">
+        <div>
+          <p class="eyebrow">Member pricing</p>
+          <h2>Join the list for weekly drops, limited bundles, and early-access pricing.</h2>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Email address</label>
+          <input id="newsletter-email" type="email" placeholder="Enter your email" required>
+          <button type="submit" class="primary-button">Join now</button>
+        </form>
+        <p class="newsletter-message" id="newsletter-message" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <aside class="cart-panel" id="cart-panel" aria-label="Shopping cart" aria-hidden="true">
+      <div class="cart-header">
+        <div>
+          <p class="eyebrow">Your basket</p>
+          <h2>Cart summary</h2>
+        </div>
+        <button class="close-cart" type="button" id="cart-close" aria-label="Close cart">×</button>
+      </div>
+
+      <div class="cart-items" id="cart-items">
+        <p class="empty-cart">Your basket is empty. Add a few premium essentials to begin.</p>
+      </div>
+
+      <div class="cart-summary">
+        <p class="cart-notice" id="cart-notice" aria-live="polite"></p>
+        <div>
+          <span>Subtotal</span>
+          <strong id="cart-subtotal">$0.00</strong>
+        </div>
+        <div>
+          <span>Delivery</span>
+          <strong id="cart-delivery">$0.00</strong>
+        </div>
+        <div class="cart-total-row">
+          <span>Total</span>
+          <strong id="cart-total">$0.00</strong>
+        </div>
+        <button class="primary-button full-width" type="button" id="checkout-trigger">Secure checkout</button>
+      </div>
+    </aside>
+  </div>
+
+  <template id="product-card-template">
+    <article class="product-card">
+      <div class="product-visual">
+        <img class="product-image" alt="">
+      </div>
+      <div class="product-content">
+        <div class="product-meta">
+          <span class="product-category"></span>
+          <strong class="product-price"></strong>
+        </div>
+        <h3 class="product-title"></h3>
+        <p class="product-description"></p>
+        <div class="product-details">
+          <span class="product-stock"></span>
+          <span class="product-rating"></span>
+        </div>
+        <div class="product-footer">
+          <span class="product-tag"></span>
+          <button type="button" class="mini-action">Add to cart</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="data/products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
